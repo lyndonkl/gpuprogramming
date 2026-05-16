@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "learner": {
+    "name": "Kushal",
+    "started_on": null,
+    "preferred_language": "triton",
+    "current_module": null,
+    "stated_goals": []
+  },
+  "module_state": {
+    "M01": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M02": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M03": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M04": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M05": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M06": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M07": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M08": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M09": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M10": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M11": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M12": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M13": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M14": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M15": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M16": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null }
+  },
+  "cross_module_signals": {
+    "recurring_misconceptions": [],
+    "strengths": [],
+    "preferred_analogies": [],
+    "challenge_calibration": { "trick_questions_seen": 0, "trick_questions_caught": 0 }
+  },
+  "session_history": []
+}

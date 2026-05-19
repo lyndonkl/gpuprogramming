@@ -2,13 +2,23 @@
   "schema_version": 1,
   "learner": {
     "name": "Kushal",
-    "started_on": null,
+    "started_on": "2026-05-16",
     "preferred_language": "triton",
-    "current_module": null,
+    "current_module": "M02",
     "stated_goals": []
   },
   "module_state": {
-    "M01": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
+    "M01": {
+      "status": "mastered",
+      "attempts": 1,
+      "kernel_path": "learner/journal/2026-05-16-M01/kernel-attempt.py",
+      "weak_spots": [
+        "Block-diversity vs dispatch overhead at extreme small block sizes (predicted BLOCK=32 third, measured sixth)",
+        "Phase-correlated vs phase-decorrelated framing only locked in after extended dialogue; revert risk in M04",
+        "Resource-budget arithmetic (max-warps × resident-blocks = total in-flight warps) not yet a first instinct"
+      ],
+      "last_touched": "2026-05-18"
+    },
     "M02": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
     "M03": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
     "M04": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null },
@@ -26,10 +36,36 @@
     "M16": { "status": "not_started", "attempts": 0, "kernel_path": null, "weak_spots": [], "last_touched": null }
   },
   "cross_module_signals": {
-    "recurring_misconceptions": [],
-    "strengths": [],
-    "preferred_analogies": [],
-    "challenge_calibration": { "trick_questions_seen": 0, "trick_questions_caught": 0 }
+    "recurring_misconceptions": [
+      "AP3-adjacent: more warps inside one block buys the same latency hiding as more warps across blocks (resolved in M01 via phase-correlated framing; re-surface in M04)",
+      "Block-diversity will compensate for dispatch overhead at extreme small block sizes (introduced and resolved in M01 C08; re-surface in M16)"
+    ],
+    "strengths": [
+      "Trap-call discipline: names the seductive distractor before committing to a final answer",
+      "Refuses to nod past confusion; will run a 10+ turn dialogue to lock a model",
+      "Did not commit AP2 (per-element loop) even on the first kernel attempt"
+    ],
+    "preferred_analogies": [
+      "rowing-crew-of-32 (for warp lockstep)",
+      "phase-correlated-vs-phase-decorrelated (for block-timeline diversity; introduced in conversation, not in the lesson)"
+    ],
+    "challenge_calibration": { "trick_questions_seen": 2, "trick_questions_caught": 2 },
+    "curriculum_signals_for_maintainer": [
+      "M01 lesson needs an altitude-map appendix (L1 through L5, L3 marked as the working altitude)",
+      "M01 lesson needs a Triton launch-syntax appendix (pointers, N, BLOCK as tl.constexpr, grid spec, triton.cdiv)",
+      "M01 U-curve story needs a third mechanism: dispatch overhead on the extreme left tail",
+      "C03 introduces tl.where without the lesson covering it; either teach it or rewrite the challenge",
+      "M01 has no 'how to run a Triton kernel' onramp; the C08 boss challenge needed orchestrator-side scaffolding to be runnable"
+    ]
   },
-  "session_history": []
+  "session_history": [
+    {
+      "date": "2026-05-18",
+      "kind": "module",
+      "module": "M01",
+      "verdict": "mastered",
+      "session_dir": "learner/journal/2026-05-16-M01/",
+      "notes": "Multi-day session spanning 2026-05-16 to 2026-05-18. 17/17 points, one trap-fall on C08 (block-diversity vs dispatch overhead) resolved in post-mortem."
+    }
+  ]
 }
